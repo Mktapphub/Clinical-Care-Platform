@@ -1,0 +1,6 @@
+{
+  "name": "Clinical Care Platform",
+  "description": "A premium-grade healthcare platform with doctor booking, electronic health records (EHR), Emergency Blood Match, and a Drug Directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_AI CHATBOT"]
+}
