@@ -43,30 +43,7 @@ Live Demo: https://clinical-care-platform.vercel.app/
 - **Icons**: `lucide-react`
 - **Security**: Local-first storage with cryptographic simulation interfaces
 
----
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-Ensure you have Node.js (v18+) and npm installed.
-
-### Installation
-
-1. Install all base dependencies:
-   ```bash
-   npm install
-   ```
-
-2. Run the development server:
-   ```bash
-   npm run dev
-   ```
-
-3. Build for production compilation:
-   ```bash
-   npm run build
-   ```
 
 ---
 
